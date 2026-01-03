@@ -26,3 +26,8 @@ Boxplots, histograms, scatter plots, correlation heatmaps to illustrate sales di
 
 ## Conclusions
 Identified top-selling platforms and genres per region, patterns between critic scores and sales, and differences in user ratings. Insights can guide marketing campaigns for 2017.
+
+| Annual Global Sales: Top 5 Platforms (2012-2016) | Average Sales per Game by Region (2012 onward)
+|--------|--------|
+|<img width="1072" height="614" alt="image" src="https://github.com/user-attachments/assets/c25b138b-093c-4566-b28d-c59004afcc74" />| <img width="642" height="423" alt="image" src="https://github.com/user-attachments/assets/bdfde82f-ecf4-4778-8691-6e5a48055209" />
+
